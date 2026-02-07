@@ -1,0 +1,153 @@
+:root {
+    --azul-oscuro: #202A63;
+    --azul-claro: #75A3F3;
+    --amarillo: #F6B646;
+    --blanco: #ffffff;
+    --gris-fondo: #f9f9fb;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    color: #333;
+    line-height: 1.6;
+    background-color: var(--blanco);
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    overflow: hidden;
+}
+
+/* Header y Navegación */
+header {
+    background: var(--azul-oscuro);
+    color: var(--blanco);
+    padding: 1.2rem 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+header .logo {
+    float: left;
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+header nav {
+    float: right;
+    margin-top: 8px;
+}
+
+header nav a {
+    color: var(--blanco);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 400;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: var(--azul-claro);
+}
+
+/* Hero Section (Bienvenida) */
+.hero {
+    background: linear-gradient(135deg, var(--azul-oscuro) 0%, #151b40 100%);
+    color: var(--blanco);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.btn-primario {
+    background: var(--amarillo);
+    color: #000;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    display: inline-block;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.btn-primario:hover {
+    transform: scale(1.05);
+    background: #e5a535;
+}
+
+/* Sección de Información y Costos */
+.info-detallada {
+    padding: 60px 0;
+    background: var(--gris-fondo);
+}
+
+.costos-caja {
+    background: var(--blanco);
+    padding: 30px;
+    border-radius: 15px;
+    border-top: 8px solid var(--amarillo);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.costos-caja h4 {
+    color: var(--azul-oscuro);
+    margin-top: 0;
+}
+
+/* Pasos del Proceso */
+.proceso {
+    padding: 60px 0;
+}
+
+.proceso h2 {
+    text-align: center;
+    color: var(--azul-oscuro);
+    margin-bottom: 40px;
+}
+
+.paso {
+    background: var(--blanco);
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #eee;
+    transition: border-color 0.3s;
+}
+
+.paso:hover {
+    border-color: var(--azul-claro);
+}
+
+.paso span {
+    background: var(--azul-claro);
+    color: var(--blanco);
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* Formulario de Contacto */
+.contacto-seccion {
+    background: var(--azul-oscuro);
+    color: var(--blanco);
+    padding: 60px 0;
+}
+
+.formulario-contacto input, 
+.formulario-contacto textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: none;
